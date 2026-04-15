@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  /* 主色 - 樱花粉/玫瑰粉系 */
+  --color-primary: #E91E63;
+  --color-primary-light: #F8D7DA;
+  --color-primary-lighter: #FCE4EC;
+  --color-primary-dark: #C2185B;
+
+  /* 中性色 */
+  --color-background: #FEFEFE;
+  --color-surface: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-text: #374151;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+
+  /* 语义色 */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 2px rgba(233, 30, 99, 0.05);
+  --shadow-md: 0 2px 8px rgba(233, 30, 99, 0.08);
+  --shadow-lg: 0 4px 16px rgba(233, 30, 99, 0.12);
+
+  /* 圆角 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-light: var(--color-primary-light);
+  --color-primary-lighter: var(--color-primary-lighter);
+  --color-primary-dark: var(--color-primary-dark);
+
+  --color-background: var(--color-background);
+  --color-surface: var(--color-surface);
+  --color-border: var(--color-border);
+  --color-foreground: var(--color-text);
+
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+  --color-info: var(--color-info);
+
+  --shadow-card: var(--shadow-md);
+  --shadow-card-hover: var(--shadow-lg);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-full: var(--radius-full);
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-primary-lighter);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-light);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* 选中文本颜色 */
+::selection {
+  background: var(--color-primary-lighter);
+  color: var(--color-primary-dark);
+}
